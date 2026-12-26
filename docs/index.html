@@ -6,7 +6,7 @@
   <title>Tonebench — photo viewer and editor</title>
   <meta name="description" content="Tonebench is a fast, private desktop app for browsing, organizing and editing your photos — RAW, HEIC and HDR included. Everything runs on your machine.">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -39,14 +39,14 @@
         no subscription.
       </p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/edin-m/tonebench-bin/releases/download/v0.1.0/Tonebench_0.1.0_x64-setup.exe">
+        <a class="btn btn-primary" href="https://github.com/edin-m/tonebench-bin/releases/download/v0.2.4/Tonebench_0.2.4_x64-setup.exe">
           Download for Windows
         </a>
-        <a class="btn" href="#download" data-mac-download data-href="https://github.com/edin-m/tonebench-bin/releases/download/v0.1.0/Tonebench_0.1.0_aarch64.dmg">
+        <a class="btn" href="#download" data-mac-download data-href="https://github.com/edin-m/tonebench-bin/releases/download/v0.2.4/Tonebench_0.2.4_aarch64.dmg">
           Download for macOS
         </a>
       </div>
-      <p class="fine">Version 0.1.0 · Windows 10/11, 64-bit · macOS on Apple Silicon (M1 and later)</p>
+      <p class="fine">Version 0.2.4 · Windows 10/11, 64-bit · macOS on Apple Silicon (M1 and later)</p>
     </div>
 
     <div class="wrap">
@@ -182,16 +182,31 @@
       <h2>Download Tonebench</h2>
       <p class="section-lead">New versions are published on GitHub.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/edin-m/tonebench-bin/releases/download/v0.1.0/Tonebench_0.1.0_x64-setup.exe">
+        <a class="btn btn-primary" href="https://github.com/edin-m/tonebench-bin/releases/download/v0.2.4/Tonebench_0.2.4_x64-setup.exe">
           Download for Windows
         </a>
-        <a class="btn" href="#download" data-mac-download data-href="https://github.com/edin-m/tonebench-bin/releases/download/v0.1.0/Tonebench_0.1.0_aarch64.dmg">
+        <a class="btn" href="#download" data-mac-download data-href="https://github.com/edin-m/tonebench-bin/releases/download/v0.2.4/Tonebench_0.2.4_aarch64.dmg">
           Download for macOS
         </a>
       </div>
       <p class="fine">
         Windows 10/11 (64-bit) · macOS on Apple Silicon · <a href="https://github.com/edin-m/tonebench-bin/releases">All releases</a>
       </p>
+
+      <div class="first-launch" id="mac-first-launch">
+        <h3>Opening Tonebench on macOS the first time</h3>
+        <p>Tonebench isn't notarized by Apple yet, so macOS blocks it once. To allow it:</p>
+        <ol>
+          <li>Open the downloaded <code>.dmg</code> and drag Tonebench to Applications.</li>
+          <li>Open Tonebench. When macOS says it can't verify the app, click <strong>Done</strong>, not <strong>Move to Trash</strong>.</li>
+          <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down to <strong>Security</strong> and click <strong>Open Anyway</strong>.</li>
+          <li>Confirm when macOS asks again. From then on Tonebench opens normally.</li>
+        </ol>
+        <figure class="shot">
+          <img src="screenshots/open-anyway.png" alt="Privacy &amp; Security settings with the Open Anyway button highlighted next to the message that Tonebench was blocked" width="760" height="500" loading="lazy">
+          <figcaption>Illustration. Your version of macOS may look a little different.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
