@@ -224,6 +224,13 @@ p { margin: 0; }
 .download .cta { margin-top: 28px; }
 .download .fine a { color: var(--text-dim); }
 
+/* ---------- subject & sky selections ---------- */
+.demos { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+.demos h3 { margin-bottom: 8px; }
+.demos p { color: var(--text-dim); font-size: 0.97rem; }
+.demo-ticks { grid-template-columns: 1fr 1fr; column-gap: 40px; margin-top: 40px; }
+
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--border-subtle); padding: 28px 0; color: var(--text-faint); font-size: 0.88rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
@@ -234,6 +241,7 @@ p { margin: 0; }
 @media (max-width: 900px) {
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
   .span-2 { width: 100%; }
+  .demos, .demo-ticks { grid-template-columns: 1fr; }
   .split, .split.reverse { grid-template-columns: 1fr; gap: 32px; }
   .split.reverse .shot { order: 2; }
   .nav-links a:not(.btn) { display: none; }

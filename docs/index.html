@@ -6,7 +6,7 @@
   <title>Tonebench — photo viewer and editor</title>
   <meta name="description" content="Tonebench is a fast, private desktop app for browsing, organizing and editing your photos — RAW, HEIC and HDR included. Everything runs on your machine.">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
@@ -19,6 +19,7 @@
     <nav class="nav-links" aria-label="Sections">
       <a href="#features">Features</a>
       <a href="#editing">Editing</a>
+      <a href="#selections">Selections</a>
       <a href="#library">Library</a>
       <a href="#formats">Formats</a>
       <a class="btn btn-small" href="#download">Download</a>
@@ -111,6 +112,55 @@
       <figure class="shot shot-portrait">
         <img src="screenshots/adjustments.png" alt="Tonebench adjustment panel with presets, a layer with a radial mask, exposure and color sliders, and a LUT" width="333" height="791" loading="lazy">
       </figure>
+    </div>
+  </section>
+
+  <section class="section" id="selections">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">Subject &amp; sky isolation</p>
+        <h2>Grade the sky or the subject on its own</h2>
+        <p class="section-lead">On-device AI makes the selection, so there is nothing to trace and nothing to upload.</p>
+      </div>
+
+      <div class="demos">
+        <article>
+          <div class="pair">
+            <figure class="shot">
+              <img src="screenshots/sky-selection.jpg" alt="Mountain landscape with the whole sky tinted red up to the ridge line" width="607" height="811" loading="lazy">
+              <figcaption>Sky selected</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="screenshots/sky-result.jpg" alt="The same landscape with a deeper blue sky and the land unchanged" width="607" height="811" loading="lazy">
+              <figcaption>Sky deepened</figcaption>
+            </figure>
+          </div>
+          <h3>Sky</h3>
+          <p>One press finds the sky and follows the skyline. Here it was deepened and cooled, while the mountain and grass stayed as they were.</p>
+        </article>
+        <article>
+          <div class="pair">
+            <figure class="shot">
+              <img src="screenshots/subject-selection.jpg" alt="Night photo of a tower with only the tower tinted red" width="550" height="771" loading="lazy">
+              <figcaption>Subject selected</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="screenshots/subject-result.jpg" alt="The same tower in colour against a darker, black and white background" width="550" height="771" loading="lazy">
+              <figcaption>Background toned down</figcaption>
+            </figure>
+          </div>
+          <h3>Subject</h3>
+          <p>Auto picks out what stands out. Here the selection is inverted, so only the background was darkened and turned black and white.</p>
+        </article>
+      </div>
+
+      <ul class="ticks demo-ticks">
+        <li><strong>Brush to detect:</strong> paint roughly over something and the AI finds its edge.</li>
+        <li><strong>Touch up by hand:</strong> add to or subtract from any selection with the brush.</li>
+        <li><strong>Pick and choose:</strong> keep or drop each detected region, or invert the lot.</li>
+        <li><strong>Works with layers:</strong> a layer's sliders change only what its mask selects.</li>
+      </ul>
+      <p class="fine center">The selections and edits above were made by Tonebench's own detection and editing engine. The red tint marks what is selected.</p>
     </div>
   </section>
 
