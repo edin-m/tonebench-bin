@@ -154,7 +154,14 @@ p { margin: 0; }
 /* ---------- macOS first launch ---------- */
 /* Left-aligned inside the centred download section: numbered steps are hard
    to follow when each line starts somewhere else. */
-.first-launch { max-width: 760px; margin: 56px auto 0; text-align: left; }
+.first-launch { max-width: 760px; margin: 56px auto 0; text-align: left; padding: 28px; border-radius: var(--radius); border: 2px solid var(--accent); background: var(--panel); animation: draw-attention 1.2s ease-out 2; }
+@keyframes draw-attention {
+  from { box-shadow: 0 0 0 0 var(--accent); }
+  to { box-shadow: 0 0 0 18px transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .first-launch { animation: none; }
+}
 .first-launch p { color: var(--text-dim); margin-top: 8px; }
 .first-launch ol { margin: 16px 0 24px; padding-left: 22px; }
 .first-launch li + li { margin-top: 8px; }
@@ -231,6 +238,11 @@ p { margin: 0; }
 .demos p { color: var(--text-dim); font-size: 0.97rem; }
 .demo-ticks { grid-template-columns: 1fr 1fr; column-gap: 40px; margin-top: 40px; }
 
+/* ---------- share ---------- */
+/* The code stays black on white in the dark theme too: some scanners can't
+   read an inverted one. */
+.qr { width: 220px; height: auto; margin: 28px auto 16px; border-radius: var(--radius); border: 1px solid var(--border); }
+
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--border-subtle); padding: 28px 0; color: var(--text-faint); font-size: 0.88rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
@@ -244,7 +256,8 @@ p { margin: 0; }
   .demos, .demo-ticks { grid-template-columns: 1fr; }
   .split, .split.reverse { grid-template-columns: 1fr; gap: 32px; }
   .split.reverse .shot { order: 2; }
-  .nav-links a:not(.btn) { display: none; }
+  /* The QR link stays: showing the code from a phone is its main use. */
+  .nav-links a:not(.btn):not(.nav-qr) { display: none; }
   .section { padding: 64px 0; }
   .hero { padding-top: 48px; }
 }

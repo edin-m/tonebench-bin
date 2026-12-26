@@ -6,7 +6,7 @@
   <title>Tonebench — photo viewer and editor</title>
   <meta name="description" content="Tonebench is a fast, private desktop app for browsing, organizing and editing your photos — RAW, HEIC and HDR included. Everything runs on your machine.">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -22,6 +22,7 @@
       <a href="#selections">Selections</a>
       <a href="#library">Library</a>
       <a href="#formats">Formats</a>
+      <a class="nav-qr" href="#share">QR code</a>
       <a class="btn btn-small" href="#download">Download</a>
     </nav>
   </div>
@@ -243,7 +244,8 @@
         Windows 10/11 (64-bit) · macOS on Apple Silicon · <a href="https://github.com/edin-m/tonebench-bin/releases">All releases</a>
       </p>
 
-      <div class="first-launch" id="mac-first-launch">
+      <!-- Hidden until a macOS download is clicked, see script.js. -->
+      <div class="first-launch" id="mac-first-launch" tabindex="-1" hidden>
         <h3>Opening Tonebench on macOS the first time</h3>
         <p>Tonebench isn't notarized by Apple yet, so macOS blocks it once. To allow it:</p>
         <ol>
@@ -260,6 +262,15 @@
     </div>
   </section>
 
+  <section class="section alt share" id="share">
+    <div class="wrap center">
+      <h2>Share Tonebench</h2>
+      <p class="section-lead">Scan to open this page on another device.</p>
+      <img class="qr" src="assets/qr.svg" alt="QR code linking to edin-m.github.io/tonebench-bin" width="220" height="220" loading="lazy">
+      <p><a href="https://edin-m.github.io/tonebench-bin/">edin-m.github.io/tonebench-bin</a></p>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -270,6 +281,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
